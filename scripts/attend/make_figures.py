@@ -35,7 +35,7 @@ from summarize_stargraph import load_run  # noqa: E402
 # Fixed color per variant (validated categorical order; never re-assigned when variants change)
 ORDER = ["nextlat", "learned_share010", "learned", "learned_share050", "uniform"]  # Manhattan shares ascending
 COLORS = {"nextlat": "#2a78d6", "learned": "#eb6834", "uniform": "#1baf7a",
-          "learned_share010": "#eda100", "learned_share050": "#e87ba4"}
+          "learned_share010": "#f2955c", "learned_share050": "#9e3a0c"}  # shares: one orange ramp, light->dark
 MARKERS = {"nextlat": "o", "learned": "s", "uniform": "^", "learned_share010": "D", "learned_share050": "v"}
 LABELS = {"nextlat": "NextLat (baseline)", "learned": "Attend, learned gate",
           "uniform": "Attend, uniform gate", "learned_share010": "Attend, learned gate, share 0.10",
